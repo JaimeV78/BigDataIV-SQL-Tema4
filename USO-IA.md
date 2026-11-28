@@ -7,8 +7,6 @@
 
 Sí. He usado Claude (Claude Code) para resolver mis problemas de acceso a GitHub, organizar las prácticas y subirlas a este repositorio. Debajo está la respuesta de la IA al prompt indicado, copiada tal cual y sin editar.
 
-**Enlace a la conversación:** _pendiente de añadir_
-
 **Respuesta de la IA (sin editar):**
 
 ```
