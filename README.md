@@ -9,3 +9,5 @@ Jaime Verdejo Mingorance · ESIC, 5º curso.
 | [`src/Practica3/`](src/Practica3/) | Ejercicios 1 a 6 sobre la tabla `movies`. Ver su [README](src/Practica3/README.md). |
 
 Todas las consultas usan sintaxis compatible con SQLite.
+
+Documento de uso de IA: [`USO-IA.md`](USO-IA.md).
